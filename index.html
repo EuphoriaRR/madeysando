@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#211A14" />
+  <title>MADÉY SANDŌ — The Art of the Japanese Sandwich</title>
+  <meta name="description" content="A premium Japanese sando house. Twelve sandwiches, each treated as an object of craft — A5 wagyū katsu, dashi tamago, and seasonal fruit on milk bread baked at dawn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="/menu/large/1.webp" />
+</head>
+<body>
+  <script>document.documentElement.className = 'js';</script>
+  <noscript><style>#loader{display:none!important}.word-inner{transform:none!important}[data-fade]{opacity:1!important}</style></noscript>
+
+  <!-- ===================================================== PRELOADER -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark">MADÉY SANDŌ</div>
+      <div class="loader__jp">マデイ・サンドー</div>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+      <div class="loader__count"><span id="loaderCount">0</span> — 100</div>
+    </div>
+  </div>
+
+  <!-- ===================================================== PROGRESS -->
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+  <!-- ===================================================== NAV -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__brand">MADÉY SANDŌ</a>
+    <div class="nav__links">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#signature">Signatures</a>
+      <a href="#collection">The Twelve</a>
+      <a href="https://api.whatsapp.com/send?phone=6288277105188&text=haloo%20kaa%2C%20sandonya%20ready%3F" class="nav__cta" target="_blank">Order Now</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===================================================== HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media" id="heroMedia">
+        <video
+          class="hero__video"
+          autoplay muted loop playsinline preload="auto"
+          poster="/menu/large/1.webp"
+          aria-hidden="true"
+          disablePictureInPicture
+          controlsList="nodownload nofullscreen noremoteplayback"
+          style="pointer-events: none;">
+          <source src="/video/hero.webm" type="video/webm" />
+        </video>
+      </div>
+      <div class="hero__jp-vert" data-fade>メダン - 喜びと贅沢</div>
+      <div class="hero__content">
+        <div class="hero__kicker" data-fade><span class="rule"></span>Medan · Est. 2023</div>
+        <h1 class="hero__title">
+          <span class="display" data-words>The Art of</span>
+          <span class="display" data-words>the Sandō</span>
+        </h1>
+        <div class="hero__sub">
+          <p data-fade>Dua belas Sando, masing-masing adalah sebuah karya seni. Roti Berkualitas, fla pilihan, buah segar, dibuat dengan hati.</p>
+          <div class="scroll-cue" data-fade>Scroll <span class="dot"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== PHILOSOPHY -->
+    <section class="section" id="philosophy">
+      <div class="wrap intro__grid">
+        <div>
+          <div class="kicker muted" data-fade style="margin-bottom:1.6rem">001 — Philosophy</div>
+          <p class="intro__statement" data-words-lines>
+            Seni sejati sebuah Sando ada pada kejujuran rasanya - kelembutan roti, krim yang ringan, dan buah yang segar.
+          </p>
+        </div>
+        <div class="field-note">
+          <p class="lead" data-fade>Madey membuktikan bahwa brand lokal Indonesia mampu menyajikan sandwich buah premium tanpa basa-basi. Sebuah interpretasi modern tentang kemewahan: berkualitas tinggi, penuh perhatian pada detail, dan terasa tulus dalam setiap sajian.</p>
+          <p class="lead" data-fade>Murni memanjakan lidah Anda dengan buah manis alami dan racikan krim lezat, menghadirkan sandwich buah premium yang lumer di mulut dan memanjakan selera Anda.</p>
+          <div class="num" data-fade>結 — Tying flavour, texture and intention together.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== SIGNATURE BAND -->
+    <section class="section dark" id="signature">
+      <div class="wrap band">
+        <div class="kicker" data-fade>002 — Signatures</div>
+        <h2 class="h-xl" data-words-lines>Four that define the house</h2>
+        <p class="lead" data-fade>Before the full collection, four sando we return to again and again. Each one is a study in a single idea, held to its highest form.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================== SIGNATURES (lateral pin) -->
+    <section class="signatures" id="signatures">
+      <div class="sig-track" id="sigTrack"><!-- panels injected --></div>
+      <div class="sig-indicator" id="sigIndicator" aria-hidden="true">
+        <div class="sig-indicator__meta">
+          <span class="sig-indicator__count"><em id="sigCurrent">01</em><span class="sep">/</span><span id="sigTotal">04</span></span>
+          <span class="sig-indicator__label" id="sigLabel">Wagyu Katsu</span>
+        </div>
+        <div class="sig-indicator__bar" id="sigBar">
+          <i class="sig-indicator__fill" id="sigFill"></i>
+          <!-- markers injected -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== QUOTE -->
+    <section class="section" id="quote">
+      <div class="quote">
+        <blockquote data-words-lines>“We are not making just "Sandwich". We are making a moment you can hold in one hand.”</blockquote>
+        <div class="by" data-fade>— Yoshie Angelin Napitupulu, Founder</div>
+      </div>
+    </section>
+
+    <!-- ===================================================== COLLECTION (infinite slider) -->
+    <section class="collection" id="collection">
+      <div class="collection__head">
+        <div>
+          <div class="kicker" data-fade>003 — The Collection</div>
+          <h2 class="h-xl" data-words-lines>The Twelve</h2>
+        </div>
+        <div class="collection__count" data-fade>全十二品 — Twelve sando, one counter</div>
+      </div>
+
+      <div class="slider" id="slider">
+        <ul class="cards" id="cards"><!-- cards injected --></ul>
+
+        <div class="slider__nav">
+          <button class="slider__btn prev" id="sliderPrev" aria-label="Previous sando">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="slider__btn next" id="sliderNext" aria-label="Next sando">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="slider__caption" id="sliderCaption" aria-live="polite">
+        <span class="slider__no" id="capNo">No. 01</span>
+        <span class="slider__name" id="capName">Wagyu Katsu</span>
+        <span class="slider__jp" id="capJp">和牛カツサンド</span>
+        <span class="slider__price" id="capPrice">¥ 4,800</span>
+      </div>
+
+      <div class="collection__hint" id="collectionHint" data-fade>Drag · Scroll · Arrows to explore <span class="arrow"></span></div>
+    </section>
+
+    <!-- ===================================================== RESERVE -->
+    <section class="section reserve" id="reserve">
+      <div class="wrap">
+        <div class="kicker" data-fade style="color:var(--gold-soft);margin-bottom:1.8rem">004 — Get Now</div>
+        <h2 class="reserve__big" data-words-lines>Limited <em>Stock!</em></h2>
+        <a href="https://api.whatsapp.com/send?phone=6288277105188&text=haloo%20kaa%2C%20sandonya%20ready%3F" target="_blank" class="btn" data-fade>
+          Order Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="locations">
+          <div class="locations__row locations__row--wide">
+            <div class="loc" data-fade>
+              <h4>K3Mart · Medan Petisah</h4>
+              <p>RS. Royal Prima<br/>JL. Ayahanda No. 78C, Lt. 1<br/>Medan, Sumatera Utara 20113</p>
+            </div>
+            <div class="loc" data-fade>
+              <h4>K3Mart · Medan Kota</h4>
+              <p>JL. Aipda KS Tubun No. 11, Pandau Hulu I<br/>Medan Kota<br/>Medan, Sumatera Utara 20211</p>
+            </div>
+          </div>
+          <div class="locations__row locations__row--narrow">
+            <div class="loc" data-fade>
+              <h4>K3Mart · Medan Sunggal</h4>
+              <p>JL. Setia Budi No. 7-8, Tj.Rejo<br/>Medan Sunggal<br/>Medan, Sumatera Utara 20154</p>
+            </div>
+            <div class="loc" data-fade>
+              <h4>K3Mart · Medan Barat</h4>
+              <p>JL. H. Adam Malik No. 56, Silalas<br/>Medan Barat<br/>Medan, Sumatera Utara 20235</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="enquiries" data-fade>
+          <div class="enquiries__rule"></div>
+          <h4>Enquiries</h4>
+          <p><a href="mailto:madey.co.indonesia@gmail.com">madey.co.indonesia@gmail.com</a><br/><a href="https://api.whatsapp.com/send?phone=6281374891268&text=haloo" target="_blank">+62 813 7489 1268</a><br/>Become a Partner</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <span class="footer__brand">MADÉY SANDŌ</span>
+      <span>喜びと贅沢 — The Art of the Japanese Sandwich</span>
+      <span>© 2023 · Medan</span>
+    </div>
+  </footer>
+
+  <!-- scroll-to-top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,2973 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "settings.json",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L1",
+      "id": "claude_settings",
+      "community": 6,
+      "norm_label": "settings.json"
+    },
+    {
+      "label": "hooks",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L2",
+      "id": "claude_settings_hooks",
+      "community": 6,
+      "norm_label": "hooks"
+    },
+    {
+      "label": "PreToolUse",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L3",
+      "id": "claude_settings_hooks_pretooluse",
+      "community": 6,
+      "norm_label": "pretooluse"
+    },
+    {
+      "label": "core.py",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L1",
+      "id": "scripts_core",
+      "community": 0,
+      "norm_label": "core.py"
+    },
+    {
+      "label": "BM25",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L96",
+      "id": "scripts_core_bm25",
+      "community": 0,
+      "norm_label": "bm25"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L99",
+      "id": "scripts_core_bm25_init",
+      "community": 0,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".tokenize()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L109",
+      "id": "scripts_core_bm25_tokenize",
+      "community": 0,
+      "norm_label": ".tokenize()"
+    },
+    {
+      "label": ".fit()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L114",
+      "id": "scripts_core_bm25_fit",
+      "community": 0,
+      "norm_label": ".fit()"
+    },
+    {
+      "label": ".score()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L133",
+      "id": "scripts_core_bm25_score",
+      "community": 0,
+      "norm_label": ".score()"
+    },
+    {
+      "label": "_load_csv()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L159",
+      "id": "scripts_core_load_csv",
+      "community": 0,
+      "norm_label": "_load_csv()"
+    },
+    {
+      "label": "_search_csv()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L165",
+      "id": "scripts_core_search_csv",
+      "community": 0,
+      "norm_label": "_search_csv()"
+    },
+    {
+      "label": "detect_domain()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L190",
+      "id": "scripts_core_detect_domain",
+      "community": 0,
+      "norm_label": "detect_domain()"
+    },
+    {
+      "label": "search()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L212",
+      "id": "scripts_core_search",
+      "community": 0,
+      "norm_label": "search()"
+    },
+    {
+      "label": "search_stack()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L234",
+      "id": "scripts_core_search_stack",
+      "community": 0,
+      "norm_label": "search_stack()"
+    },
+    {
+      "label": "BM25 ranking algorithm for text search",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L97",
+      "id": "scripts_core_rationale_97",
+      "community": 0,
+      "norm_label": "bm25 ranking algorithm for text search"
+    },
+    {
+      "label": "Lowercase, split, remove punctuation, filter short words",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L110",
+      "id": "scripts_core_rationale_110",
+      "community": 0,
+      "norm_label": "lowercase, split, remove punctuation, filter short words"
+    },
+    {
+      "label": "Build BM25 index from documents",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L115",
+      "id": "scripts_core_rationale_115",
+      "community": 0,
+      "norm_label": "build bm25 index from documents"
+    },
+    {
+      "label": "Score all documents against query",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L134",
+      "id": "scripts_core_rationale_134",
+      "community": 0,
+      "norm_label": "score all documents against query"
+    },
+    {
+      "label": "Load CSV and return list of dicts",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L160",
+      "id": "scripts_core_rationale_160",
+      "community": 0,
+      "norm_label": "load csv and return list of dicts"
+    },
+    {
+      "label": "Core search function using BM25",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L166",
+      "id": "scripts_core_rationale_166",
+      "community": 0,
+      "norm_label": "core search function using bm25"
+    },
+    {
+      "label": "Auto-detect the most relevant domain from query",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L191",
+      "id": "scripts_core_rationale_191",
+      "community": 0,
+      "norm_label": "auto-detect the most relevant domain from query"
+    },
+    {
+      "label": "Main search function with auto-domain detection",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L213",
+      "id": "scripts_core_rationale_213",
+      "community": 0,
+      "norm_label": "main search function with auto-domain detection"
+    },
+    {
+      "label": "Search stack-specific guidelines",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L235",
+      "id": "scripts_core_rationale_235",
+      "community": 0,
+      "norm_label": "search stack-specific guidelines"
+    },
+    {
+      "label": "design_system.py",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L1",
+      "id": "scripts_design_system",
+      "community": 1,
+      "norm_label": "design_system.py"
+    },
+    {
+      "label": "DesignSystemGenerator",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L37",
+      "id": "scripts_design_system_designsystemgenerator",
+      "community": 4,
+      "norm_label": "designsystemgenerator"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L40",
+      "id": "scripts_design_system_designsystemgenerator_init",
+      "community": 4,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "._load_reasoning()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L43",
+      "id": "scripts_design_system_designsystemgenerator_load_reasoning",
+      "community": 4,
+      "norm_label": "._load_reasoning()"
+    },
+    {
+      "label": "._multi_domain_search()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L51",
+      "id": "scripts_design_system_designsystemgenerator_multi_domain_search",
+      "community": 4,
+      "norm_label": "._multi_domain_search()"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L51",
+      "id": "str",
+      "community": 1,
+      "norm_label": "str"
+    },
+    {
+      "label": "._find_reasoning_rule()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L64",
+      "id": "scripts_design_system_designsystemgenerator_find_reasoning_rule",
+      "community": 4,
+      "norm_label": "._find_reasoning_rule()"
+    },
+    {
+      "label": "._apply_reasoning()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L88",
+      "id": "scripts_design_system_designsystemgenerator_apply_reasoning",
+      "community": 4,
+      "norm_label": "._apply_reasoning()"
+    },
+    {
+      "label": "._select_best_match()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L122",
+      "id": "scripts_design_system_designsystemgenerator_select_best_match",
+      "community": 4,
+      "norm_label": "._select_best_match()"
+    },
+    {
+      "label": "._extract_results()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L159",
+      "id": "scripts_design_system_designsystemgenerator_extract_results",
+      "community": 4,
+      "norm_label": "._extract_results()"
+    },
+    {
+      "label": ".generate()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L163",
+      "id": "scripts_design_system_designsystemgenerator_generate",
+      "community": 4,
+      "norm_label": ".generate()"
+    },
+    {
+      "label": "format_ascii_box()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L242",
+      "id": "scripts_design_system_format_ascii_box",
+      "community": 1,
+      "norm_label": "format_ascii_box()"
+    },
+    {
+      "label": "format_markdown()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L367",
+      "id": "scripts_design_system_format_markdown",
+      "community": 1,
+      "norm_label": "format_markdown()"
+    },
+    {
+      "label": "generate_design_system()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L462",
+      "id": "scripts_design_system_generate_design_system",
+      "community": 1,
+      "norm_label": "generate_design_system()"
+    },
+    {
+      "label": "bool",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L462",
+      "id": "bool",
+      "community": 1,
+      "norm_label": "bool"
+    },
+    {
+      "label": "persist_design_system()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L491",
+      "id": "scripts_design_system_persist_design_system",
+      "community": 1,
+      "norm_label": "persist_design_system()"
+    },
+    {
+      "label": "format_master_md()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L542",
+      "id": "scripts_design_system_format_master_md",
+      "community": 1,
+      "norm_label": "format_master_md()"
+    },
+    {
+      "label": "format_page_override_md()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L805",
+      "id": "scripts_design_system_format_page_override_md",
+      "community": 1,
+      "norm_label": "format_page_override_md()"
+    },
+    {
+      "label": "_generate_intelligent_overrides()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L914",
+      "id": "scripts_design_system_generate_intelligent_overrides",
+      "community": 1,
+      "norm_label": "_generate_intelligent_overrides()"
+    },
+    {
+      "label": "_detect_page_type()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L1020",
+      "id": "scripts_design_system_detect_page_type",
+      "community": 1,
+      "norm_label": "_detect_page_type()"
+    },
+    {
+      "label": "Generates design system recommendations from aggregated searches.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L38",
+      "id": "scripts_design_system_rationale_38",
+      "community": 4,
+      "norm_label": "generates design system recommendations from aggregated searches."
+    },
+    {
+      "label": "Load reasoning rules from CSV.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L44",
+      "id": "scripts_design_system_rationale_44",
+      "community": 4,
+      "norm_label": "load reasoning rules from csv."
+    },
+    {
+      "label": "Execute searches across multiple domains.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L52",
+      "id": "scripts_design_system_rationale_52",
+      "community": 4,
+      "norm_label": "execute searches across multiple domains."
+    },
+    {
+      "label": "Find matching reasoning rule for a category.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L65",
+      "id": "scripts_design_system_rationale_65",
+      "community": 4,
+      "norm_label": "find matching reasoning rule for a category."
+    },
+    {
+      "label": "Apply reasoning rules to search results.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L89",
+      "id": "scripts_design_system_rationale_89",
+      "community": 4,
+      "norm_label": "apply reasoning rules to search results."
+    },
+    {
+      "label": "Select best matching result based on priority keywords.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L123",
+      "id": "scripts_design_system_rationale_123",
+      "community": 4,
+      "norm_label": "select best matching result based on priority keywords."
+    },
+    {
+      "label": "Extract results list from search result dict.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L160",
+      "id": "scripts_design_system_rationale_160",
+      "community": 4,
+      "norm_label": "extract results list from search result dict."
+    },
+    {
+      "label": "Generate complete design system recommendation.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L164",
+      "id": "scripts_design_system_rationale_164",
+      "community": 4,
+      "norm_label": "generate complete design system recommendation."
+    },
+    {
+      "label": "Format design system as ASCII box with emojis (MCP-style).",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L243",
+      "id": "scripts_design_system_rationale_243",
+      "community": 1,
+      "norm_label": "format design system as ascii box with emojis (mcp-style)."
+    },
+    {
+      "label": "Format design system as markdown.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L368",
+      "id": "scripts_design_system_rationale_368",
+      "community": 1,
+      "norm_label": "format design system as markdown."
+    },
+    {
+      "label": "Main entry point for design system generation.      Args:         query: Search",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L464",
+      "id": "scripts_design_system_rationale_464",
+      "community": 1,
+      "norm_label": "main entry point for design system generation.      args:         query: search"
+    },
+    {
+      "label": "Persist design system to design-system/<project>/ folder using Master + Override",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L492",
+      "id": "scripts_design_system_rationale_492",
+      "community": 1,
+      "norm_label": "persist design system to design-system/<project>/ folder using master + override"
+    },
+    {
+      "label": "Format design system as MASTER.md with hierarchical override logic.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L543",
+      "id": "scripts_design_system_rationale_543",
+      "community": 1,
+      "norm_label": "format design system as master.md with hierarchical override logic."
+    },
+    {
+      "label": "Format a page-specific override file with intelligent AI-generated content.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L806",
+      "id": "scripts_design_system_rationale_806",
+      "community": 1,
+      "norm_label": "format a page-specific override file with intelligent ai-generated content."
+    },
+    {
+      "label": "Generate intelligent overrides based on page type using layered search.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L915",
+      "id": "scripts_design_system_rationale_915",
+      "community": 1,
+      "norm_label": "generate intelligent overrides based on page type using layered search."
+    },
+    {
+      "label": "Detect page type from context and search results.",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L1021",
+      "id": "scripts_design_system_rationale_1021",
+      "community": 1,
+      "norm_label": "detect page type from context and search results."
+    },
+    {
+      "label": "search.py",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/search.py",
+      "source_location": "L1",
+      "id": "scripts_search",
+      "community": 9,
+      "norm_label": "search.py"
+    },
+    {
+      "label": "format_output()",
+      "file_type": "code",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/search.py",
+      "source_location": "L30",
+      "id": "scripts_search_format_output",
+      "community": 9,
+      "norm_label": "format_output()"
+    },
+    {
+      "label": "Format results for Claude consumption (token-optimized)",
+      "file_type": "rationale",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/search.py",
+      "source_location": "L31",
+      "id": "scripts_search_rationale_31",
+      "community": 9,
+      "norm_label": "format results for claude consumption (token-optimized)"
+    },
+    {
+      "label": "settings.json",
+      "file_type": "code",
+      "source_file": ".vscode/settings.json",
+      "source_location": "L1",
+      "id": "vscode_settings",
+      "community": 11,
+      "norm_label": "settings.json"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "id": "package",
+      "community": 5,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "id": "package_name",
+      "community": 5,
+      "norm_label": "name"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "id": "package_private",
+      "community": 5,
+      "norm_label": "private"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "id": "package_version",
+      "community": 5,
+      "norm_label": "version"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "id": "package_type",
+      "community": 5,
+      "norm_label": "type"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "id": "package_description",
+      "community": 5,
+      "norm_label": "description"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "id": "package_scripts",
+      "community": 5,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "id": "package_scripts_dev",
+      "community": 5,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "id": "package_scripts_build",
+      "community": 5,
+      "norm_label": "build"
+    },
+    {
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "id": "package_scripts_preview",
+      "community": 5,
+      "norm_label": "preview"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "id": "package_dependencies",
+      "community": 5,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "graphify",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "id": "package_dependencies_graphify",
+      "community": 5,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "gsap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "id": "package_dependencies_gsap",
+      "community": 5,
+      "norm_label": "gsap"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "id": "package_devdependencies",
+      "community": 5,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "vite",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "id": "package_devdependencies_vite",
+      "community": 5,
+      "norm_label": "vite"
+    },
+    {
+      "label": "optimize.py",
+      "file_type": "code",
+      "source_file": "scripts/optimize.py",
+      "source_location": "L1",
+      "id": "scripts_optimize",
+      "community": 8,
+      "norm_label": "optimize.py"
+    },
+    {
+      "label": "resize_w()",
+      "file_type": "code",
+      "source_file": "scripts/optimize.py",
+      "source_location": "L16",
+      "id": "scripts_optimize_resize_w",
+      "community": 8,
+      "norm_label": "resize_w()"
+    },
+    {
+      "label": "Create optimized WebP web versions of each sando image into public/ for Vite. -",
+      "file_type": "rationale",
+      "source_file": "scripts/optimize.py",
+      "source_location": "L1",
+      "id": "scripts_optimize_rationale_1",
+      "community": 8,
+      "norm_label": "create optimized webp web versions of each sando image into public/ for vite. -"
+    },
+    {
+      "label": "horizontalLoop.js",
+      "file_type": "code",
+      "source_file": "src/horizontalLoop.js",
+      "source_location": "L1",
+      "id": "src_horizontalloop",
+      "community": 2,
+      "norm_label": "horizontalloop.js"
+    },
+    {
+      "label": "horizontalLoop()",
+      "file_type": "code",
+      "source_file": "src/horizontalLoop.js",
+      "source_location": "L10",
+      "id": "src_horizontalloop_horizontalloop",
+      "community": 2,
+      "norm_label": "horizontalloop()"
+    },
+    {
+      "label": "main.js",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L1",
+      "id": "src_main",
+      "community": 2,
+      "norm_label": "main.js"
+    },
+    {
+      "label": "img()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L17",
+      "id": "src_main_img",
+      "community": 2,
+      "norm_label": "img()"
+    },
+    {
+      "label": "splitWords()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L20",
+      "id": "src_main_splitwords",
+      "community": 2,
+      "norm_label": "splitwords()"
+    },
+    {
+      "label": "buildSignatures()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L43",
+      "id": "src_main_buildsignatures",
+      "community": 2,
+      "norm_label": "buildsignatures()"
+    },
+    {
+      "label": "buildCollection()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L86",
+      "id": "src_main_buildcollection",
+      "community": 2,
+      "norm_label": "buildcollection()"
+    },
+    {
+      "label": "runLoader()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L102",
+      "id": "src_main_runloader",
+      "community": 2,
+      "norm_label": "runloader()"
+    },
+    {
+      "label": "initHero()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L136",
+      "id": "src_main_inithero",
+      "community": 2,
+      "norm_label": "inithero()"
+    },
+    {
+      "label": "initReveals()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L163",
+      "id": "src_main_initreveals",
+      "community": 2,
+      "norm_label": "initreveals()"
+    },
+    {
+      "label": "initSignatures()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L190",
+      "id": "src_main_initsignatures",
+      "community": 2,
+      "norm_label": "initsignatures()"
+    },
+    {
+      "label": "initCollection()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L286",
+      "id": "src_main_initcollection",
+      "community": 2,
+      "norm_label": "initcollection()"
+    },
+    {
+      "label": "initChrome()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L417",
+      "id": "src_main_initchrome",
+      "community": 2,
+      "norm_label": "initchrome()"
+    },
+    {
+      "label": "initAnchors()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L426",
+      "id": "src_main_initanchors",
+      "community": 2,
+      "norm_label": "initanchors()"
+    },
+    {
+      "label": "boot()",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L441",
+      "id": "src_main_boot",
+      "community": 2,
+      "norm_label": "boot()"
+    },
+    {
+      "label": "menu.js",
+      "file_type": "code",
+      "source_file": "src/menu.js",
+      "source_location": "L1",
+      "id": "src_menu",
+      "community": 2,
+      "norm_label": "menu.js"
+    },
+    {
+      "label": "MENU",
+      "file_type": "code",
+      "source_file": "src/menu.js",
+      "source_location": "L5",
+      "id": "src_menu_menu",
+      "community": 2,
+      "norm_label": "menu"
+    },
+    {
+      "label": "SPOTLIGHTS",
+      "file_type": "code",
+      "source_file": "src/menu.js",
+      "source_location": "L129",
+      "id": "src_menu_spotlights",
+      "community": 2,
+      "norm_label": "spotlights"
+    },
+    {
+      "label": "vite.config.js",
+      "file_type": "code",
+      "source_file": "vite.config.js",
+      "source_location": "L1",
+      "id": "vite_config",
+      "community": 10,
+      "norm_label": "vite.config.js"
+    },
+    {
+      "label": "copilot-instructions.md",
+      "file_type": "document",
+      "source_file": ".github/copilot-instructions.md",
+      "source_location": "L1",
+      "id": "github_copilot_instructions",
+      "community": 12,
+      "norm_label": "copilot-instructions.md"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": ".github/copilot-instructions.md",
+      "source_location": "L1",
+      "id": "github_copilot_instructions_graphify",
+      "community": 12,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L1",
+      "id": "ui_ux_pro_max_skill",
+      "community": 3,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "ui-ux-pro-max",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L1",
+      "id": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "community": 3,
+      "norm_label": "ui-ux-pro-max"
+    },
+    {
+      "label": "Prerequisites",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L5",
+      "id": "ui_ux_pro_max_skill_prerequisites",
+      "community": 3,
+      "norm_label": "prerequisites"
+    },
+    {
+      "label": "How to Use This Workflow",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L32",
+      "id": "ui_ux_pro_max_skill_how_to_use_this_workflow",
+      "community": 7,
+      "norm_label": "how to use this workflow"
+    },
+    {
+      "label": "Step 1: Analyze User Requirements",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L36",
+      "id": "ui_ux_pro_max_skill_step_1_analyze_user_requirements",
+      "community": 7,
+      "norm_label": "step 1: analyze user requirements"
+    },
+    {
+      "label": "Step 2: Generate Design System (REQUIRED)",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L44",
+      "id": "ui_ux_pro_max_skill_step_2_generate_design_system_required",
+      "community": 7,
+      "norm_label": "step 2: generate design system (required)"
+    },
+    {
+      "label": "Step 2b: Persist Design System (Master + Overrides Pattern)",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L63",
+      "id": "ui_ux_pro_max_skill_step_2b_persist_design_system_master_overrides_pattern",
+      "community": 7,
+      "norm_label": "step 2b: persist design system (master + overrides pattern)"
+    },
+    {
+      "label": "Step 3: Supplement with Detailed Searches (as needed)",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L88",
+      "id": "ui_ux_pro_max_skill_step_3_supplement_with_detailed_searches_as_needed",
+      "community": 7,
+      "norm_label": "step 3: supplement with detailed searches (as needed)"
+    },
+    {
+      "label": "Step 4: Stack Guidelines (Default: html-tailwind)",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L106",
+      "id": "ui_ux_pro_max_skill_step_4_stack_guidelines_default_html_tailwind",
+      "community": 7,
+      "norm_label": "step 4: stack guidelines (default: html-tailwind)"
+    },
+    {
+      "label": "Search Reference",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L118",
+      "id": "ui_ux_pro_max_skill_search_reference",
+      "community": 3,
+      "norm_label": "search reference"
+    },
+    {
+      "label": "Available Domains",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L120",
+      "id": "ui_ux_pro_max_skill_available_domains",
+      "community": 3,
+      "norm_label": "available domains"
+    },
+    {
+      "label": "Available Stacks",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L135",
+      "id": "ui_ux_pro_max_skill_available_stacks",
+      "community": 3,
+      "norm_label": "available stacks"
+    },
+    {
+      "label": "Example Workflow",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L152",
+      "id": "ui_ux_pro_max_skill_example_workflow",
+      "community": 3,
+      "norm_label": "example workflow"
+    },
+    {
+      "label": "Step 1: Analyze Requirements",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L156",
+      "id": "ui_ux_pro_max_skill_step_1_analyze_requirements",
+      "community": 3,
+      "norm_label": "step 1: analyze requirements"
+    },
+    {
+      "label": "Step 2: Generate Design System (REQUIRED)",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L162",
+      "id": "ui_ux_pro_max_skill_step_2_generate_design_system_required_162",
+      "community": 3,
+      "norm_label": "step 2: generate design system (required)"
+    },
+    {
+      "label": "Step 3: Supplement with Detailed Searches (as needed)",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L170",
+      "id": "ui_ux_pro_max_skill_step_3_supplement_with_detailed_searches_as_needed_170",
+      "community": 3,
+      "norm_label": "step 3: supplement with detailed searches (as needed)"
+    },
+    {
+      "label": "Step 4: Stack Guidelines",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L180",
+      "id": "ui_ux_pro_max_skill_step_4_stack_guidelines",
+      "community": 3,
+      "norm_label": "step 4: stack guidelines"
+    },
+    {
+      "label": "Output Formats",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L190",
+      "id": "ui_ux_pro_max_skill_output_formats",
+      "community": 3,
+      "norm_label": "output formats"
+    },
+    {
+      "label": "Tips for Better Results",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L204",
+      "id": "ui_ux_pro_max_skill_tips_for_better_results",
+      "community": 3,
+      "norm_label": "tips for better results"
+    },
+    {
+      "label": "Common Rules for Professional UI",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L215",
+      "id": "ui_ux_pro_max_skill_common_rules_for_professional_ui",
+      "community": 3,
+      "norm_label": "common rules for professional ui"
+    },
+    {
+      "label": "Icons & Visual Elements",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L219",
+      "id": "ui_ux_pro_max_skill_icons_visual_elements",
+      "community": 3,
+      "norm_label": "icons & visual elements"
+    },
+    {
+      "label": "Interaction & Cursor",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L228",
+      "id": "ui_ux_pro_max_skill_interaction_cursor",
+      "community": 3,
+      "norm_label": "interaction & cursor"
+    },
+    {
+      "label": "Light/Dark Mode Contrast",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L236",
+      "id": "ui_ux_pro_max_skill_light_dark_mode_contrast",
+      "community": 3,
+      "norm_label": "light/dark mode contrast"
+    },
+    {
+      "label": "Layout & Spacing",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L245",
+      "id": "ui_ux_pro_max_skill_layout_spacing",
+      "community": 3,
+      "norm_label": "layout & spacing"
+    },
+    {
+      "label": "Pre-Delivery Checklist",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L255",
+      "id": "ui_ux_pro_max_skill_pre_delivery_checklist",
+      "community": 3,
+      "norm_label": "pre-delivery checklist"
+    },
+    {
+      "label": "Visual Quality",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L259",
+      "id": "ui_ux_pro_max_skill_visual_quality",
+      "community": 3,
+      "norm_label": "visual quality"
+    },
+    {
+      "label": "Interaction",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L266",
+      "id": "ui_ux_pro_max_skill_interaction",
+      "community": 3,
+      "norm_label": "interaction"
+    },
+    {
+      "label": "Light/Dark Mode",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L272",
+      "id": "ui_ux_pro_max_skill_light_dark_mode",
+      "community": 3,
+      "norm_label": "light/dark mode"
+    },
+    {
+      "label": "Layout",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L278",
+      "id": "ui_ux_pro_max_skill_layout",
+      "community": 3,
+      "norm_label": "layout"
+    },
+    {
+      "label": "Accessibility",
+      "file_type": "document",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L284",
+      "id": "ui_ux_pro_max_skill_accessibility",
+      "community": 3,
+      "norm_label": "accessibility"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/settings.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "claude_settings",
+      "target": "claude_settings_hooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/settings.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "claude_settings_hooks",
+      "target": "claude_settings_hooks_pretooluse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core",
+      "target": "scripts_core_bm25"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L190",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core",
+      "target": "scripts_core_detect_domain"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core",
+      "target": "scripts_core_load_csv"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L212",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core",
+      "target": "scripts_core_search"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L165",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core",
+      "target": "scripts_core_search_csv"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L234",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core",
+      "target": "scripts_core_search_stack"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L114",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_bm25",
+      "target": "scripts_core_bm25_fit"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_bm25",
+      "target": "scripts_core_bm25_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_bm25",
+      "target": "scripts_core_bm25_score"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L109",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_bm25",
+      "target": "scripts_core_bm25_tokenize"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_97",
+      "target": "scripts_core_bm25"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search_csv",
+      "target": "scripts_core_bm25"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_bm25_fit",
+      "target": "scripts_core_bm25_tokenize"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_bm25_score",
+      "target": "scripts_core_bm25_tokenize"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_110",
+      "target": "scripts_core_bm25_tokenize"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_115",
+      "target": "scripts_core_bm25_fit"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L177",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search_csv",
+      "target": "scripts_core_bm25_fit"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_134",
+      "target": "scripts_core_bm25_score"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L178",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search_csv",
+      "target": "scripts_core_bm25_score"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_160",
+      "target": "scripts_core_load_csv"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search_csv",
+      "target": "scripts_core_load_csv"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L166",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_166",
+      "target": "scripts_core_search_csv"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L223",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search",
+      "target": "scripts_core_search_csv"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L244",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search_stack",
+      "target": "scripts_core_search_csv"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_191",
+      "target": "scripts_core_detect_domain"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L215",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_search",
+      "target": "scripts_core_detect_domain"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L213",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_213",
+      "target": "scripts_core_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L166",
+      "weight": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_generate",
+      "target": "scripts_core_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_multi_domain_search",
+      "target": "scripts_core_search"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L928",
+      "weight": 1.0,
+      "source": "scripts_design_system_generate_intelligent_overrides",
+      "target": "scripts_core_search"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/core.py",
+      "source_location": "L235",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_core_rationale_235",
+      "target": "scripts_core_search_stack"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_designsystemgenerator"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L1020",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_detect_page_type"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_format_ascii_box"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L367",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_format_markdown"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L542",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_format_master_md"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L805",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_format_page_override_md"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L462",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_generate_design_system"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L914",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_generate_intelligent_overrides"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L491",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system",
+      "target": "scripts_design_system_persist_design_system"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_apply_reasoning"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_extract_results"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_find_reasoning_rule"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_generate"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_load_reasoning"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_multi_domain_search"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator",
+      "target": "scripts_design_system_designsystemgenerator_select_best_match"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L478",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "scripts_design_system_designsystemgenerator"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_38",
+      "target": "scripts_design_system_designsystemgenerator"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_init",
+      "target": "scripts_design_system_designsystemgenerator_load_reasoning"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_44",
+      "target": "scripts_design_system_designsystemgenerator_load_reasoning"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L177",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_generate",
+      "target": "scripts_design_system_designsystemgenerator_multi_domain_search"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_multi_domain_search",
+      "target": "str"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_52",
+      "target": "scripts_design_system_designsystemgenerator_multi_domain_search"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_apply_reasoning",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_find_reasoning_rule",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_generate",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L1020",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_detect_page_type",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_format_ascii_box",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L367",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_format_markdown",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L542",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_format_master_md",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L805",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_format_page_override_md",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L462",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L914",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_intelligent_overrides",
+      "target": "str"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L491",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_persist_design_system",
+      "target": "str"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_apply_reasoning",
+      "target": "scripts_design_system_designsystemgenerator_find_reasoning_rule"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_65",
+      "target": "scripts_design_system_designsystemgenerator_find_reasoning_rule"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L173",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_generate",
+      "target": "scripts_design_system_designsystemgenerator_apply_reasoning"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_89",
+      "target": "scripts_design_system_designsystemgenerator_apply_reasoning"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L186",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_generate",
+      "target": "scripts_design_system_designsystemgenerator_select_best_match"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L123",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_123",
+      "target": "scripts_design_system_designsystemgenerator_select_best_match"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L181",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_designsystemgenerator_generate",
+      "target": "scripts_design_system_designsystemgenerator_extract_results"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_160",
+      "target": "scripts_design_system_designsystemgenerator_extract_results"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L479",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "scripts_design_system_designsystemgenerator_generate"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_164",
+      "target": "scripts_design_system_designsystemgenerator_generate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L487",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "scripts_design_system_format_ascii_box"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L243",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_243",
+      "target": "scripts_design_system_format_ascii_box"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L486",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "scripts_design_system_format_markdown"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L368",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_368",
+      "target": "scripts_design_system_format_markdown"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L462",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "bool"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L483",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_design_system",
+      "target": "scripts_design_system_persist_design_system"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L464",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_464",
+      "target": "scripts_design_system_generate_design_system"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L522",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_persist_design_system",
+      "target": "scripts_design_system_format_master_md"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L530",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_persist_design_system",
+      "target": "scripts_design_system_format_page_override_md"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L492",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_492",
+      "target": "scripts_design_system_persist_design_system"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L543",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_543",
+      "target": "scripts_design_system_format_master_md"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L812",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_format_page_override_md",
+      "target": "scripts_design_system_generate_intelligent_overrides"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L806",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_806",
+      "target": "scripts_design_system_format_page_override_md"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L938",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_generate_intelligent_overrides",
+      "target": "scripts_design_system_detect_page_type"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L915",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_915",
+      "target": "scripts_design_system_generate_intelligent_overrides"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/design_system.py",
+      "source_location": "L1021",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_design_system_rationale_1021",
+      "target": "scripts_design_system_detect_page_type"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/search.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_search",
+      "target": "scripts_search_format_output"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/scripts/search.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_search_rationale_31",
+      "target": "scripts_search_format_output"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_dependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_description"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_devdependencies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_name"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_private"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_scripts"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_type"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package",
+      "target": "package_version"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_build"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_dev"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_preview"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_graphify"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_gsap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vite"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/optimize.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_optimize",
+      "target": "scripts_optimize_resize_w"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/optimize.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_optimize_rationale_1",
+      "target": "scripts_optimize"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/horizontalLoop.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_horizontalloop",
+      "target": "src_horizontalloop_horizontalloop"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_horizontalloop"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_horizontalloop_horizontalloop"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L316",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_initcollection",
+      "target": "src_horizontalloop_horizontalloop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L441",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_boot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_buildcollection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_buildsignatures"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_img"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L426",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_initanchors"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L417",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_initchrome"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L286",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_initcollection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L136",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_inithero"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_initreveals"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L190",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_initsignatures"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_runloader"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_splitwords"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_menu"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_menu_menu"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_menu_spotlights"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L442",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_buildsignatures"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L443",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_buildcollection"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L450",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_runloader"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L451",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_inithero"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L444",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_initreveals"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L445",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_initsignatures"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L446",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_initcollection"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L447",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_initchrome"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L448",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_boot",
+      "target": "src_main_initanchors"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/menu.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_menu",
+      "target": "src_menu_menu"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/menu.js",
+      "source_location": "L129",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_menu",
+      "target": "src_menu_spotlights"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".github/copilot-instructions.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "github_copilot_instructions",
+      "target": "github_copilot_instructions_graphify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill",
+      "target": "ui_ux_pro_max_skill_ui_ux_pro_max"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L215",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_common_rules_for_professional_ui"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_example_workflow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_how_to_use_this_workflow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L190",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_output_formats"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L255",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_pre_delivery_checklist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_prerequisites"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_search_reference"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L204",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_ui_ux_pro_max",
+      "target": "ui_ux_pro_max_skill_tips_for_better_results"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_how_to_use_this_workflow",
+      "target": "ui_ux_pro_max_skill_step_1_analyze_user_requirements"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_how_to_use_this_workflow",
+      "target": "ui_ux_pro_max_skill_step_2_generate_design_system_required"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_how_to_use_this_workflow",
+      "target": "ui_ux_pro_max_skill_step_2b_persist_design_system_master_overrides_pattern"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_how_to_use_this_workflow",
+      "target": "ui_ux_pro_max_skill_step_3_supplement_with_detailed_searches_as_needed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_how_to_use_this_workflow",
+      "target": "ui_ux_pro_max_skill_step_4_stack_guidelines_default_html_tailwind"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_search_reference",
+      "target": "ui_ux_pro_max_skill_available_domains"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_search_reference",
+      "target": "ui_ux_pro_max_skill_available_stacks"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_example_workflow",
+      "target": "ui_ux_pro_max_skill_step_1_analyze_requirements"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L162",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_example_workflow",
+      "target": "ui_ux_pro_max_skill_step_2_generate_design_system_required_162"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L170",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_example_workflow",
+      "target": "ui_ux_pro_max_skill_step_3_supplement_with_detailed_searches_as_needed_170"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L180",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_example_workflow",
+      "target": "ui_ux_pro_max_skill_step_4_stack_guidelines"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_common_rules_for_professional_ui",
+      "target": "ui_ux_pro_max_skill_icons_visual_elements"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L228",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_common_rules_for_professional_ui",
+      "target": "ui_ux_pro_max_skill_interaction_cursor"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L245",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_common_rules_for_professional_ui",
+      "target": "ui_ux_pro_max_skill_layout_spacing"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L236",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_common_rules_for_professional_ui",
+      "target": "ui_ux_pro_max_skill_light_dark_mode_contrast"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L284",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_pre_delivery_checklist",
+      "target": "ui_ux_pro_max_skill_accessibility"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L266",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_pre_delivery_checklist",
+      "target": "ui_ux_pro_max_skill_interaction"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L278",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_pre_delivery_checklist",
+      "target": "ui_ux_pro_max_skill_layout"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L272",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_pre_delivery_checklist",
+      "target": "ui_ux_pro_max_skill_light_dark_mode"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".kiro/steering/ui-ux-pro-max/SKILL.md",
+      "source_location": "L259",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ui_ux_pro_max_skill_pre_delivery_checklist",
+      "target": "ui_ux_pro_max_skill_visual_quality"
+    }
+  ],
+  "hyperedges": []
+}
